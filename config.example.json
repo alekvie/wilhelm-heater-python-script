@@ -1,0 +1,10 @@
+{
+  "active": "terrace1",
+  "profiles": {
+    "terrace1": {
+      "name": "Wilhelm Terrasse 1",
+      "address": "AA:BB:CC:DD:EE:FF",
+      "password": "your-heater-password"
+    }
+  }
+}
